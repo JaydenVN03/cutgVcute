@@ -1,302 +1,99 @@
 <!DOCTYPE html>
 <html lang="vi">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gửi cậu một điều 💗</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            font-family: "Segoe UI", sans-serif;
-            background: linear-gradient(135deg, #ffe0ec, #f5e6ff, #fff0f5);
-            padding: 20px;
-        }
-
-        .card {
-            position: relative;
-            z-index: 2;
-            width: 100%;
-            max-width: 420px;
-            padding: 35px 25px;
-            text-align: center;
-            border-radius: 28px;
-            background: rgba(255, 255, 255, 0.88);
-            box-shadow: 0 15px 50px rgba(230, 100, 160, 0.2);
-            border: 1px solid white;
-            animation: appear 0.8s ease;
-        }
-
-        @keyframes appear {
-            from {
-                opacity: 0;
-                transform: translateY(25px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .emoji {
-            font-size: 75px;
-            margin-bottom: 15px;
-            animation: heartbeat 1.5s infinite;
-        }
-
-        @keyframes heartbeat {
-
-            0%,
-            100% {
-                transform: scale(1);
-            }
-
-            50% {
-                transform: scale(1.12);
-            }
-        }
-
-        h1 {
-            color: #e75480;
-            font-size: 27px;
-            margin-bottom: 15px;
-        }
-
-        .message {
-            color: #6d5261;
-            font-size: 16px;
-            line-height: 1.8;
-            margin-bottom: 25px;
-        }
-
-        .buttons {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        button {
-            width: 100%;
-            padding: 14px;
-            border: none;
-            border-radius: 50px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        button:hover {
-            transform: translateY(-3px);
-        }
-
-        .yes {
-            color: white;
-            background: linear-gradient(135deg, #ff6b9d, #e75480);
-            box-shadow: 0 5px 15px #ffb3cc;
-        }
-
-        .think {
-            color: #d94f7b;
-            background: #fff0f5;
-            border: 1px solid #ffc4d6;
-        }
-
-        .footer {
-            margin-top: 25px;
-            color: #b58a9c;
-            font-size: 12px;
-        }
-
-        .heart {
-            position: fixed;
-            bottom: -30px;
-            z-index: 1;
-            pointer-events: none;
-            animation: floatUp linear forwards;
-        }
-
-        @keyframes floatUp {
-            to {
-                transform: translateY(-110vh) rotate(360deg);
-                opacity: 0;
-            }
-        }
-
-        #result {
-            display: none;
-        }
-
-        #result h1 {
-            font-size: 30px;
-        }
-
-        .reset {
-            margin-top: 15px;
-            color: white;
-            background: #e75480;
-        }
-
-        @media (max-width: 400px) {
-            .card {
-                padding: 28px 20px;
-            }
-
-            h1 {
-                font-size: 24px;
-            }
-        }
-
-        .buttons {
-            position: relative;
-            min-height: 110px;
-        }
-
-        .think {
-            position: relative;
-            z-index: 5;
-            transition: left 0.2s ease, top 0.2s ease;
-        }
-
-        .think.running {
-            position: fixed;
-            width: 190px;
-            z-index: 100;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff1f5" />
+  <title>Happy Birthday Cẩm Vân 🎂</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Pacifico&display=swap');
+    :root{--pink:#ff6f9f;--deep:#b83268;--ink:#563247;--cream:#fffaf7}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;min-height:100vh;color:var(--ink);font-family:'Be Vietnam Pro',sans-serif;background:radial-gradient(circle at 15% 15%,#ffe0eb 0,transparent 30%),radial-gradient(circle at 90% 75%,#ffe7d6 0,transparent 28%),linear-gradient(135deg,#fff8f8,#fff0f5 55%,#fff8ee);overflow-x:hidden}
+    .page{min-height:100vh;display:grid;place-items:center;padding:34px 18px;position:relative;isolation:isolate}
+    .glow{position:fixed;width:280px;height:280px;border-radius:50%;filter:blur(70px);opacity:.35;z-index:-1;animation:float 8s ease-in-out infinite alternate}
+    .glow.one{background:#ff9cbd;top:4%;left:-100px}.glow.two{background:#ffd18d;right:-110px;bottom:3%;animation-delay:-3s}
+    .card{width:min(760px,100%);text-align:center;padding:clamp(28px,6vw,58px) clamp(20px,6vw,64px);background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.95);border-radius:30px;box-shadow:0 24px 80px rgba(159,65,103,.13);backdrop-filter:blur(12px);position:relative;overflow:hidden}
+    .card:before{content:'';position:absolute;inset:9px;border:1px dashed #f6bfd0;border-radius:23px;pointer-events:none}
+    .eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:#c36b8c;font-weight:700}
+    h1{font-family:Pacifico,cursive;font-weight:400;font-size:clamp(2.8rem,9vw,5.4rem);line-height:1.2;margin:12px 0 4px;color:var(--deep);text-shadow:3px 4px 0 #ffe0e9}
+    .year{font-size:1.05rem;color:#a96b83;margin:8px 0 24px}
+    .cake{font-size:clamp(5rem,15vw,7.5rem);display:inline-block;filter:drop-shadow(0 12px 12px #edabc055);animation:bob 3s ease-in-out infinite;cursor:pointer;user-select:none}
+    .message{font-size:clamp(1rem,2.7vw,1.14rem);line-height:1.9;max-width:540px;margin:22px auto 26px;color:#765366}
+    .message strong{color:#bd4778}
+    .wish{display:none;margin:22px auto 0;max-width:530px;padding:20px 22px;border-radius:18px;background:#fff1f5;border:1px solid #ffd5e2;line-height:1.85;animation:appear .6s ease both}
+    .wish.show{display:block}
+    button{border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(135deg,#ff83aa,#e85c91);color:white;font:600 .98rem 'Be Vietnam Pro',sans-serif;box-shadow:0 9px 22px #e85c9140;cursor:pointer;transition:transform .2s,box-shadow .2s;position:relative;z-index:2}
+    button:hover{transform:translateY(-3px);box-shadow:0 13px 28px #e85c9155}button:active{transform:scale(.97)}
+    .signature{margin-top:28px;font-size:.85rem;color:#b28a9b}
+    .signature span{color:#e76c98}
+    .sparkle{position:fixed;pointer-events:none;z-index:5;animation:fall linear forwards;font-size:20px}
+    .footer{margin-top:18px;font-size:.75rem;color:#c49aaa}
+    @keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+    @keyframes float{to{transform:translate(30px,-25px) scale(1.15)}}
+    @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes fall{0%{transform:translateY(-10vh) rotate(0);opacity:0}10%{opacity:1}100%{transform:translateY(110vh) rotate(720deg);opacity:0}}
+    @media(max-width:480px){.card{border-radius:24px}.eyebrow{letter-spacing:.15em}.message{line-height:1.8}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+  </style>
 </head>
-
 <body>
-    <main class="card">
-        <section id="question">
-            <div class="emoji">💌</div>
+  <div class="glow one"></div><div class="glow two"></div>
+  <main class="page">
+    <section class="card" aria-label="Thiệp chúc mừng sinh nhật">
+      <div class="eyebrow">A little celebration for you</div>
+      <h1>Happy Birthday</h1>
+      <div class="year">Ngô Cẩm Vân · 29.12.2026</div>
+      <div class="cake" id="cake" title="Chạm vào chiếc bánh nhé!" role="button" tabindex="0" aria-label="Tạo pháo giấy">🎂</div>
+      <p class="message">
+        Chúc <strong>Cẩm Vân</strong> có một ngày sinh nhật thật vui vẻ và ngập tràn yêu thương!<br>
+        Mong tuổi mới sẽ mang đến thật nhiều <strong>niềm vui, may mắn</strong>,<br>
+        những trải nghiệm tuyệt vời và mọi điều tốt đẹp nhất. 🌷
+      </p>
+      <button id="wishBtn">Mở lời chúc đặc biệt 💌</button>
+      <div class="wish" id="wish">
+        Chúc Vân luôn xinh đẹp, tự tin và rạng rỡ theo cách riêng của mình.
+        Mong mọi dự định đều thuận lợi, những điều Vân mong chờ sẽ dần thành hiện thực.
+        Hãy cười thật nhiều và tận hưởng trọn vẹn tuổi 23 nhé! 💖
+      </div>
+      <div class="signature">Made with <span>♥</span> just for Cẩm Vân</div>
+      <div class="footer">May your day be as lovely as you are ✨</div>
+    </section>
+  </main>
+  <script>
+    const wishBtn = document.getElementById('wishBtn');
+    const wish = document.getElementById('wish');
+    const cake = document.getElementById('cake');
+    let opened = false;
 
-            <h1>Gửi Trà My Cute...</h1>
+    function celebrate(amount = 34) {
+      const symbols = ['🎉','✨','💖','🌸','🎊','💕'];
+      for (let i = 0; i < amount; i++) {
+        const item = document.createElement('span');
+        item.className = 'sparkle';
+        item.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        item.style.left = Math.random() * 100 + 'vw';
+        item.style.top = (-10 - Math.random() * 25) + 'px';
+        item.style.animationDuration = (3 + Math.random() * 4) + 's';
+        item.style.animationDelay = (Math.random() * 1.2) + 's';
+        item.style.fontSize = (15 + Math.random() * 18) + 'px';
+        document.body.appendChild(item);
+        setTimeout(() => item.remove(), 8500);
+      }
+    }
 
-            <p class="message">
-                Tui có chuyện này muốn nói với bà lâu rồi.<br />
-                Nói ra thì hơi ngại, nhưng mà... 🥹<br /><br />
-                <strong>Tui..... thích bà mất rồi!</strong><br />
-                bà có muốn choa Tui một cơ hội tìm hiểu bà không?
-            </p>
-
-            <div class="buttons">
-                <button class="yes" onclick="accept()">
-                    💗 Đồng ý, cho Tui cơ hội!
-                </button>
-
-                <button class="think" id="thinkBtn">
-                 💭 Để tui suy nghĩ đã...
-                </button>
-            </div>
-
-            <p class="footer">
-                Được tạo bằng một chút dũng cảm và rất nhiều tình cảm ♡
-            </p>
-        </section>
-
-        <section id="result">
-            <div class="emoji">🥰</div>
-            <h1>Year!!!</h1>
-
-            <p class="message" id="resultMessage">
-                Hôm nay chắc chắn là một ngày tuyệt vời rồi! 💖
-            </p>
-
-            <button class="yes" onclick="sendMessage()">
-                💌 Nhắn tin cho tui
-            </button>
-
-            <button class="reset" onclick="goBack()">
-                ↩ Quay lại
-            </button>
-        </section>
-    </main>
-
-    <script>
-        // THAY THÔNG TIN CỦA BẠN Ở ĐÂY
-        const myName = "Tui";
-        const myContact = ""; // Ví dụ: số điện thoại hoặc username
-
-        function accept() {
-            document.getElementById("question").style.display = "none";
-            document.getElementById("result").style.display = "block";
-
-            document.getElementById("resultMessage").innerHTML =
-                `Cảm ơn bà đã cho <strong>${myName}</strong> một cơ hội! 💖<br><br>` +
-                "Mình cứ từ từ tìm hiểu nhau nhé. 🌷";
-
-            for (let i = 0; i < 35; i++) {
-                setTimeout(createHeart, i * 80);
-            }
-        }
-
-        const thinkBtn = document.getElementById("thinkBtn");
-
-        function moveThinkButton() {
-            thinkBtn.classList.add("running");
-
-            const maxX = window.innerWidth - thinkBtn.offsetWidth - 10;
-            const maxY = window.innerHeight - thinkBtn.offsetHeight - 10;
-
-            const x = Math.max(10, Math.random() * maxX);
-            const y = Math.max(10, Math.random() * maxY);
-
-            thinkBtn.style.left = x + "px";
-            thinkBtn.style.top = y + "px";
-        }
-
-        thinkBtn.addEventListener("mouseenter", moveThinkButton);
-
-        thinkBtn.addEventListener("touchstart", function (event) {
-            event.preventDefault();
-            moveThinkButton();
-        }, { passive: false });
-
-        thinkBtn.addEventListener("click", function (event) {
-            event.preventDefault();
-            moveThinkButton();
-        });
-        function sendMessage() {
-            window.location.href = "https://fb.com/nyh04";
-        }
-
-        function goBack() {
-            document.getElementById("result").style.display = "none";
-            document.getElementById("question").style.display = "block";
-        }
-
-        function createHeart() {
-            const heart = document.createElement("div");
-            heart.className = "heart";
-            heart.textContent = ["💗", "💕", "💖", "💘", "🌸"][
-                Math.floor(Math.random() * 5)
-            ];
-
-            heart.style.left = Math.random() * 100 + "vw";
-            heart.style.fontSize = 15 + Math.random() * 20 + "px";
-            heart.style.animationDuration = 3 + Math.random() * 4 + "s";
-
-            document.body.appendChild(heart);
-
-            setTimeout(() => heart.remove(), 7000);
-        }
-
-        // Thỉnh thoảng tạo trái tim bay nền.
-        setInterval(createHeart, 700);
-    </script>
+    wishBtn.addEventListener('click', () => {
+      opened = !opened;
+      wish.classList.toggle('show', opened);
+      wishBtn.textContent = opened ? 'Gửi thêm thật nhiều yêu thương 💗' : 'Mở lời chúc đặc biệt 💌';
+      if (opened) celebrate(55);
+    });
+    cake.addEventListener('click', () => celebrate(45));
+    cake.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); celebrate(45); }
+    });
+    window.addEventListener('load', () => setTimeout(() => celebrate(24), 500));
+  </script>
 </body>
-
 </html>
